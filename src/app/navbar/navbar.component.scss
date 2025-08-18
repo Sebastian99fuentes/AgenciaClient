@@ -1,26 +1,50 @@
+header {
+     background-color: transparent;
+     padding: 10px 30px;
+     background-color: transparent;
+     box-shadow: #1656a8 0px 0px 10px;
+     /* Contenedor principal del nav */
+.nab-Content {
+                
+                justify-content: space-between; /* logo a la izquierda, links a la derecha */
+                align-items: center; /* centra verticalmente */
+     }   
+      
+     .logo {
+          display: flex;
+          align-items: center;
+          width: 30%;
+          h3 {
+               color: #2571d4;
+               padding-top: 10px;
+          }
+     
+          img {
+               
+               width: 60px;
+               height: 60px;
+               margin-right: 10px;
+          }
+     }
+     
 
-.nab-Content{
- box-shadow: 0 2px 8px rgba(248, 246, 246, 0.1);  
+     .Nab-Social {
+               display: flex;
+               font-size: 180%;
+               gap: 20px;
+               
 
-   
+                a{
+                      text-decoration: none;
+                      color: #1656a8;
 
-}
-.Nab-Social {
-padding-top: 20px;
-text-align: center;
-font-size: 150%;
-background-color:#042b52 ;
-
-     a{
-          text-decoration: none;
-          color: #f3efef;
-          font-family:  "Roboto";
-          transition: color 0.3s;
+                      transition: color 0.3s;
           
 
-          &:hover {     
-               color: #738bdb;
-          }
-      }
+                            &:hover {     
+                          color: #738bdb;
+                            }
+                 }
+     }
 
 }
